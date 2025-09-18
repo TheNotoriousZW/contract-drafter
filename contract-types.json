@@ -1,0 +1,106 @@
+{
+  "Business & Commercial": [
+    "Sales of Goods Agreement",
+    "Purchase Order / Supply Agreement",
+    "Service Agreement (General, Professional, Consulting)",
+    "Franchise Agreement",
+    "Distribution / Reseller Agreement",
+    "Joint Venture Agreement",
+    "Partnership / Shareholders / Operating Agreement",
+    "Licensing Agreement (IP, Software, Brand)",
+    "Non-Disclosure Agreement (NDA)",
+    "Master Services Agreement (MSA)",
+    "Statement of Work (SOW)"
+  ],
+  "Employment & HR": [
+    "Employment Agreement",
+    "Independent Contractor Agreement",
+    "Offer Letter",
+    "Internship Agreement",
+    "Non-Compete Agreement",
+    "Non-Solicitation Agreement",
+    "Severance / Separation Agreement",
+    "Consulting Agreement (HR-related)"
+  ],
+  "Real Estate": [
+    "Residential Lease Agreement",
+    "Commercial Lease Agreement",
+    "Real Estate Purchase & Sale Agreement",
+    "Sublease Agreement",
+    "Lease Termination Agreement",
+    "Property Management Agreement",
+    "Construction / Renovation Agreement",
+    "Easement Agreement"
+  ],
+  "Finance & Lending": [
+    "Loan Agreement (Personal, Business)",
+    "Promissory Note",
+    "Security Agreement (Pledge of Collateral)",
+    "Guarantee Agreement",
+    "Credit Facility Agreement",
+    "Investment Agreement",
+    "Convertible Note / SAFE"
+  ],
+  "Corporate & Governance": [
+    "Articles of Incorporation / Organization",
+    "Bylaws / Operating Agreement (LLC)",
+    "Board Resolutions",
+    "Shareholders’ Agreement",
+    "Stock Purchase Agreement",
+    "Founder Agreement",
+    "Confidentiality & IP Assignment Agreement (Employees/Founders)"
+  ],
+  "Intellectual Property & Technology": [
+    "Software License Agreement",
+    "SaaS Subscription Agreement",
+    "Data Processing Agreement (DPA)",
+    "API Terms of Use",
+    "Technology Transfer Agreement",
+    "Content License Agreement",
+    "Website Terms of Service",
+    "Privacy Policy",
+    "Open Source Contribution / Use Agreement"
+  ],
+  "Healthcare & Life Sciences": [
+    "Physician Services Agreement",
+    "Clinical Trial Agreement",
+    "HIPAA Business Associate Agreement (BAA)",
+    "Research Collaboration Agreement",
+    "Medical Equipment Lease Agreement"
+  ],
+  "Construction & Engineering": [
+    "General Contractor Agreement",
+    "Subcontractor Agreement",
+    "Design-Build Agreement",
+    "Supply of Materials Agreement",
+    "Maintenance Agreement"
+  ],
+  "Entertainment, Media & Creative": [
+    "Talent Agreement (Actor, Model, Influencer)",
+    "Music Licensing Agreement",
+    "Publishing Agreement",
+    "Sponsorship Agreement",
+    "Event Venue Rental Agreement",
+    "Photography / Media Release"
+  ],
+  "Government & Public Sector": [
+    "Government Procurement Contract",
+    "Public Works Contract",
+    "Research Grant Agreement",
+    "Non-Disclosure Agreement (with Government Entity)"
+  ],
+  "Dispute Resolution & Settlement": [
+    "Settlement Agreement",
+    "Arbitration Agreement",
+    "Mediation Agreement",
+    "Release of Claims"
+  ],
+  "Personal & Family": [
+    "Prenuptial Agreement",
+    "Postnuptial Agreement",
+    "Divorce Settlement Agreement",
+    "Child Custody Agreement",
+    "Power of Attorney",
+    "Living Will / Healthcare Directive"
+  ]
+}
