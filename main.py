@@ -46,7 +46,6 @@ def build_agent(lawyer, client, matter, checkpointer):
     )
 
 
-
 @app.post("/generate")
 async def generate_contract(draft_request: DraftRequest, req: Request):
     workflow = ContractGeneratorAgent(lawyer=draft_request.lawyer, 
